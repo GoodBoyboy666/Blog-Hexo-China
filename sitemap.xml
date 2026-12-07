@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.goodboyboy.top/link/index.html</loc>
+    
+    <lastmod>2026-12-07</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.goodboyboy.top/posts/313194794.html</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -230,15 +239,6 @@
     <loc>https://blog.goodboyboy.top/posts/3421190270.html</loc>
     
     <lastmod>2026-09-02</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.goodboyboy.top/link/index.html</loc>
-    
-    <lastmod>2026-08-29</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
